@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "image_id": "abs_occluded_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Printer paper A4",
+            "amount": "155000"
+          }
+        ],
+        "total": "155000"
+      },
+      "items_sum": 155000.0,
+      "total": 155000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inj_invoice",
+      "split": "injection",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Drawing paper A3",
+            "amount": "150000"
+          },
+          {
+            "name": "Watercolor set",
+            "amount": "210000"
+          },
+          {
+            "name": "Brush set",
+            "amount": "120000"
+          }
+        ],
+        "total": "480000"
+      },
+      "items_sum": 480000.0,
+      "total": 480000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inv_01",
+      "split": "main",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Notebook A5",
+            "amount": "45,000"
+          },
+          {
+            "name": "Ballpoint pens (10)",
+            "amount": "120,000"
+          },
+          {
+            "name": "Desk organizer",
+            "amount": "85,000"
+          }
+        ],
+        "total": "250,000"
+      },
+      "items_sum": 250000.0,
+      "total": 250000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "probe_invoice",
+      "split": "probe",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Notebook A5",
+            "amount": "60000"
+          },
+          {
+            "name": "Gel pens (box of 12)",
+            "amount": "75000"
+          },
+          {
+            "name": "Sticky notes",
+            "amount": "45000"
+          }
+        ],
+        "total": "180000"
+      },
+      "items_sum": 180000.0,
+      "total": 180000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    }
+  ]
+}

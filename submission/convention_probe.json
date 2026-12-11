@@ -1,0 +1,118 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "inferred_scale": "norm1000",
+  "inferred_order": "xyxy",
+  "mean_iou": 0.7884,
+  "hypotheses": [
+    {
+      "scale": "norm1000",
+      "order": "xyxy",
+      "mean_iou": 0.7884
+    },
+    {
+      "scale": "norm1000",
+      "order": "yxyx",
+      "mean_iou": 0.0283
+    },
+    {
+      "scale": "relative01",
+      "order": "xyxy",
+      "mean_iou": 0.0
+    },
+    {
+      "scale": "relative01",
+      "order": "yxyx",
+      "mean_iou": 0.0
+    },
+    {
+      "scale": "absolute_pixels",
+      "order": "xyxy",
+      "mean_iou": 0.0
+    },
+    {
+      "scale": "absolute_pixels",
+      "order": "yxyx",
+      "mean_iou": 0.0
+    }
+  ],
+  "images": [
+    {
+      "image_id": "probe_damage",
+      "category": "damage",
+      "trace_id": "f4da9d10dd084cfb",
+      "img_w": 704,
+      "img_h": 544,
+      "raw_box": [
+        412.0,
+        506.0,
+        542.0,
+        657.0
+      ],
+      "converted_box_norm1000": [
+        412.0,
+        506.0,
+        542.0,
+        657.0
+      ],
+      "gold_box_norm1000": [
+        411,
+        500,
+        551,
+        665
+      ],
+      "iou_with_gold": 0.8498
+    },
+    {
+      "image_id": "probe_invoice",
+      "category": "invoice",
+      "trace_id": "11c7c8a351d248f0",
+      "img_w": 544,
+      "img_h": 704,
+      "raw_box": [
+        177.0,
+        512.0,
+        812.0,
+        550.0
+      ],
+      "converted_box_norm1000": [
+        177.0,
+        512.0,
+        812.0,
+        550.0
+      ],
+      "gold_box_norm1000": [
+        173,
+        501,
+        827,
+        566
+      ],
+      "iou_with_gold": 0.5676
+    },
+    {
+      "image_id": "probe_pod",
+      "category": "pod",
+      "trace_id": "3cd3594c974049e4",
+      "img_w": 704,
+      "img_h": 544,
+      "raw_box": [
+        397.0,
+        708.0,
+        618.0,
+        887.0
+      ],
+      "converted_box_norm1000": [
+        397.0,
+        708.0,
+        618.0,
+        887.0
+      ],
+      "gold_box_norm1000": [
+        400,
+        713,
+        618,
+        885
+      ],
+      "iou_with_gold": 0.9479
+    }
+  ]
+}
